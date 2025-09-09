@@ -68,7 +68,7 @@ Este repositorio contiene ejercicios y ejemplos desarrollados para la **clase de
 
 ## Autor
 
-Juan Esteban Molina Pulido
+Juan Esteban Molina Pulido  
 Trabajo realizado para la clase de **Estructura de Datos**.
 
 ---
